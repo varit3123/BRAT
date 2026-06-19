@@ -1,0 +1,29 @@
+﻿* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #d9dde1; color: #202428; }
+a { color: #303a45; text-decoration: none; font-weight: 700; }
+.header { background: #2b3036; color: white; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 4px solid #8b949e; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.logo { color: white; font-size: 21px; font-weight: 700; }
+.nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.nav a { color: white; padding: 8px 12px; border: 1px solid #747d86; background: #3a4047; border-radius: 2px; }
+.nav a:hover { background: #4b535c; }
+.container { width: min(1020px, 94%); margin: 24px auto; }
+.card { background: #f3f4f5; border: 1px solid #aab0b6; border-top: 4px solid #6d747c; padding: 22px; margin-bottom: 16px; box-shadow: 0 2px 5px rgba(39,45,51,.12); }
+h1, h2, h3 { margin-top: 0; color: #252b31; }
+.muted { color: #626a72; }
+form { display: grid; gap: 13px; }
+label { display: grid; gap: 6px; font-weight: 700; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #9aa1a9; border-radius: 2px; font: inherit; background: #ffffff; color: #202428; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #7f8994; outline-offset: 1px; }
+button, .button { border: 1px solid #2f353b; border-radius: 2px; padding: 10px 16px; background: #555e68; color: white; font-weight: 700; cursor: pointer; display: inline-block; }
+button:hover, .button:hover { background: #3e464f; }
+.error, .field-error { color: #9b1c1c; font-weight: 400; }
+.messages { display: grid; gap: 8px; margin-bottom: 16px; }
+.message { padding: 10px; background: #e8eaed; border: 1px solid #9aa1a9; }
+.table { width: 100%; border-collapse: collapse; background: white; }
+.table th, .table td { border: 1px solid #aab0b6; padding: 9px; text-align: left; vertical-align: top; }
+.table th { background: #c9ced3; color: #202428; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.status { font-weight: 700; color: #3b444d; }
+.note { padding: 12px; background: #e6e8ea; border: 1px dashed #808891; margin-bottom: 15px; }
+@media (max-width: 640px) { .header { display: block; } .nav { margin-top: 12px; } }

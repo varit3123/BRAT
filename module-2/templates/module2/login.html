@@ -1,0 +1,24 @@
+﻿{% load static %}
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Учебный центр - вход</title><link rel="stylesheet" href="{% static 'module2/styles.css' %}"></head>
+<body>
+<header class="header"><a class="logo" href="{% url 'module2:login' %}">Портал водных курсов</a><nav class="nav"><a href="{% url 'module2:login' %}">Вход</a><a href="{% url 'module2:register' %}">Регистрация</a><a href="{% url 'module2:admin' %}">Админ</a></nav></header>
+<main class="container">
+  {% if messages %}<div class="messages">{% for message in messages %}<div class="message">{{ message }}</div>{% endfor %}</div>{% endif %}
+  <section class="card">
+    <h1>Вход в учебный портал</h1>
+    <p class="muted">Войдите, чтобы посмотреть заявки и оставить отзыв после обучения.</p>
+    <div class="note">Демо-пользователь: demo26 / Demo2026</div>
+    <form method="post" novalidate>{% csrf_token %}
+      <label>Логин {{ form.login }}<span class="field-error">{{ form.login.errors|striptags }}</span></label>
+      <label>Пароль {{ form.password }}<span class="field-error">{{ form.password.errors|striptags }}</span></label>
+      <div class="error">{{ form.non_field_errors|striptags }}</div>
+      <button type="submit">Войти</button>
+    </form>
+    <p><a href="{% url 'module2:register' %}">Перейти к регистрации</a></p>
+  </section>
+</main>
+</body>
+</html>
+

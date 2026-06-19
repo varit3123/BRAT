@@ -1,0 +1,10 @@
+﻿{% load static %}
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Запись на курс</title><link rel="stylesheet" href="{% static 'module1/styles.css' %}"></head>
+<body>
+<header class="header"><a class="logo" href="{% url 'module1:cabinet' %}">Речной учебный центр</a><nav class="nav"><a href="{% url 'module1:cabinet' %}">Заявки</a><a href="{% url 'module1:request' %}">Записаться</a><a href="{% url 'module1:logout' %}">Выход</a></nav></header>
+<main class="container"><section class="card"><h1>Запись на обучение</h1><p class="muted">Выберите тип транспорта, дату старта и способ оплаты.</p><form method="post" novalidate>{% csrf_token %}{{ form.as_p }}<button type="submit">Отправить заявку</button></form></section></main>
+</body>
+</html>
+
